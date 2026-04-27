@@ -1,0 +1,6 @@
+@AccountManagement_HostAddress = http://localhost:5206
+
+GET {{AccountManagement_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
